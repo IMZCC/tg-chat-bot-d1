@@ -1,0 +1,21 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "tg-chat-bot-d1",
+  "main": "src/index.js",
+  "compatibility_date": "2025-12-01",
+  "upload_source_maps": true,
+  "observability": {
+    "enabled": true
+  },
+  "d1_databases": [
+    {
+      "binding": "TG_BOT_DB",
+      "database_name": "tg-chat-db",
+      "database_id": "7bb69ad3-8883-4ca7-b0d6-0ec923b10eaf"
+    }
+  ],
+  "keep_vars": true,
+  "triggers": {
+    "crons": ["17 * * * *"]
+  }
+}
